@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mood Travel</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Mood Based Travel</h1>
+    <p>Select your mood and find your perfect destination!</p>
+
+    <div class="mood-cards">
+      <div class="card" onclick="showDestination('romantic')">❤️ Romantic</div>
+      <div class="card" onclick="showDestination('adventure')">🏔 Adventure</div>
+      <div class="card" onclick="showDestination('relax')">😌 Relax</div>
+      <div class="card" onclick="showDestination('nature')">🌿 Nature</div>
+    </div>
+
+    <div class="result" id="result">
+      <h2 id="destinationName"></h2>
+      <img id="destinationImage" src="" alt="Destination Image">
+      <p id="destinationDesc"></p>
+    </div>
+  </div>
+
+  
+</body>
+<script src="./app.js"></script>
+</html>
